@@ -1,0 +1,14 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Runtime data (quiz, student results, marks sheet)
+data/
+results_*.json
+latest_quiz.json
+marks_sheet.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/

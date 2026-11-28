@@ -1,0 +1,3 @@
+[server]
+# Uploaded study material is only used as quiz text, so a small limit is enough (in MB)
+maxUploadSize = 5
